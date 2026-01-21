@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #EFE9DC;
+    --foreground: #1D3515;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .container-width {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .h1-title {
+    @apply text-4xl md:text-6xl font-bold tracking-tight;
+  }
+  
+  .h2-title {
+    @apply text-3xl md:text-5xl font-semibold tracking-tight;
+  }
+  
+  .btn-primary {
+    @apply bg-accent-gold text-white px-6 py-3 rounded-full font-medium transition-all duration-300 hover:bg-opacity-90 hover:scale-105 active:scale-95 shadow-md hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-primary text-white px-6 py-3 rounded-full font-medium transition-all duration-300 hover:bg-primary-light hover:scale-105 active:scale-95 shadow-md;
+  }
+
+  .btn-outline {
+    @apply border-2 border-primary text-primary px-6 py-3 rounded-full font-medium transition-all duration-300 hover:bg-primary hover:text-white hover:scale-105;
+  }
+}
